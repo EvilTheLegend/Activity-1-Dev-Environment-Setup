@@ -1,0 +1,3 @@
+### Comparison of VS Code Extensions
+
+The VS Code extensions provide different features that improve the development experience. The Python and Java extensions help developers write, run, and debug programs in their respective programming languages. Prettier automatically formats code, making it cleaner and easier to read. GitLens improves Git integration by displaying code history, authorship, and blame annotations, helping developers understand changes made to a project. Live Share allows multiple developers to collaborate on the same code in real time by sharing their editing sessions. Together, these extensions make VS Code a more powerful development environment.
