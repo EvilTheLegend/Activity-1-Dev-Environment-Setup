@@ -1,15 +1,49 @@
-# Activity 1 – Dev Environment Setup
+Hello! My name is Shreyes, and I am currently pursuing a B.Tech in Computer Science and Engineering with a specialization in Internet of Things (IoT) at REVA University. I am interested in programming, software development, and exploring new technologies. Through these activities, I aimed to improve my practical knowledge of development tools, programming languages, version control, and collaborative coding.
 
-## Introduction
+Activities Completed
 
-This repository contains the activities completed to set up and explore a development environment using Visual Studio Code. It includes programs written in C, Python, and Java, along with practical demonstrations of useful VS Code extensions such as Prettier, GitLens, and Live Share. The purpose of these activities is to understand programming environment setup, code formatting, version control, and real-time collaboration.
+1. C/C++ Development Environment Setup
 
-## C/C++ Environment Setup
+Installed Visual Studio Code and the C/C++ extension.
 
-1. Installed Visual Studio Code to write and execute C/C++ programs.
-2. Installed the C/C++ extension for code editing and debugging support.
-3. Installed and configured MinGW-w64 as the C/C++ compiler.
-4. Verified the compiler installation using `gcc --version`.
-5. Initially faced difficulty configuring the compiler path, which was resolved by setting the MinGW-w64 bin directory in the system PATH.
-6. Created a `hello.c` program to test the environment.
-7. Successfully compiled the program using `gcc hello.c -o hello.exe` and executed it to display "Hello, World!".
+Installed and configured MinGW-w64.
+
+Verified the compiler using gcc --version.
+
+Created and executed a C program displaying "Hello, World!".
+
+Documented the setup process and the issues faced during configuration.
+
+2. Python Development
+
+Installed Python and verified the installation.
+
+Installed the Python extension in VS Code.
+
+Created and executed a Python Hello World program.
+
+3. Java Development
+
+Installed and configured the Java Development Kit (JDK).
+
+Verified Java and Java compiler versions.
+
+Installed the Extension Pack for Java.
+
+Created, compiled, and executed a Java Hello World program.
+
+4. VS Code Extensions
+
+Prettier: Used it to automatically format JavaScript code.
+
+GitLens: Explored Git history and line-by-line blame annotations.
+
+Live Share: Collaborated with a friend by sharing a coding session and editing code together in real time.
+
+Git and GitHub
+
+Created a GitHub repository to maintain the activities and their source files. Used Git commands such as git add, git commit, git push, and git log to track changes and upload the work. Maintained separate commits with descriptive messages.
+
+Conclusion
+
+These activities helped me gain hands-on experience with different programming environments, VS Code extensions, Git version control, and real-time collaboration. They also improved my understanding of how developers organize projects, manage code, and work together using modern development tools.
