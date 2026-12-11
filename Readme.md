@@ -47,3 +47,14 @@ Created a GitHub repository to maintain the activities and their source files. U
 Conclusion
 
 These activities helped me gain hands-on experience with different programming environments, VS Code extensions, Git version control, and real-time collaboration. They also improved my understanding of how developers organize projects, manage code, and work together using modern development tools.
+
+## Collaboration Log
+
+**Collaboration Partner:** Prithvi  
+**GitHub Username:** [@pruthviharalayya5-droid](https://github.com/pruthviharalayya5-droid)
+
+**What We Built:**  
+Collaborated on a simple C program containing a `greet()` function that displays a greeting message. The code was committed and pushed to GitHub with proper collaboration credit.
+
+**What I Learned:**  
+I learned how to collaborate using Git and GitHub, create commits with proper attribution, and track code contributions using GitLens.
